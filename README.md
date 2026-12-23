@@ -36,15 +36,17 @@ v0.1（2026-12-21）是首次公开的初稿，当时分为两篇；原文件保
 
 - **所有版本总记录 DOI：** [10.5281/zenodo.25480398](https://doi.org/10.5281/zenodo.25480398)
 - **v0.1 版本 DOI：** [10.5281/zenodo.25480399](https://doi.org/10.5281/zenodo.25480399) —— 对应 [GitHub Release v0.1](https://github.com/Duanqun100/paper/releases/tag/v0.1)，该版本快照固定。
-- **v0.2：** 对应 [GitHub Release v0.2](https://github.com/Duanqun100/paper/releases/tag/v0.2)。Zenodo 独立版本 DOI 待归档后补充。
+- **v0.2 版本 DOI：** [10.5281/zenodo.25577163](https://doi.org/10.5281/zenodo.25577163) —— 对应 [GitHub Release v0.2](https://github.com/Duanqun100/paper/releases/tag/v0.2)，该版本快照固定。
 
 引用格式（APA，v0.1 已存档版本）：
 
 > Duanqun. (2026). *迭代自我理论（上篇、下篇）：公开初稿 v0.1* (Version v0.1). Zenodo. https://doi.org/10.5281/zenodo.25480399
 
-引用 v0.2 工作稿时，请注明作者、篇名、版本、修订日期与仓库地址：
+引用格式（APA，v0.2 已存档版本）：
 
-> Duanqun. (2026). *迭代自我理论：并发生成、选择性继承与写回（修订版 1224）* (Version v0.2) [修订工作稿]. GitHub. https://github.com/Duanqun100/paper/releases/tag/v0.2
+> Duanqun. (2026). *迭代自我理论：并发生成、选择性继承与写回（修订版 1224）* (Version v0.2) [修订工作稿]. Zenodo. https://doi.org/10.5281/zenodo.25577163
+
+引用时请注明作者、篇名、版本、修订日期与仓库地址。
 
 ## 许可
 
